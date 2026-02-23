@@ -1,0 +1,7 @@
+src_old/
+src_old_2/
+venv/
+data/
+.idea/
+CLAUDE.md
+dgm_env_3.yml
